@@ -8,3 +8,5 @@ axum = "0.8.8"
 serde = { version = "1.0.228", features = ["derive"] }
 sqlx = { version = "0.8.6", features = ["postgres", "runtime-tokio-native-tls", "migrate"] }
 tokio = { version = "1.49.0", features = ["full"] }
+dotenv = "0.15"
+env = "1.0.1"
